@@ -1,5 +1,6 @@
 *) Infinite scrolling using ajax vs asp.net mvc
 1. join, filter, where with condition
+   select in, select not in
 2. infinite scrolling using Ajax vs MVC
 
 	http://www.binaryintellect.net/articles/6d19edd9-7582-4caf-b254-73deca44ecfb.aspx
