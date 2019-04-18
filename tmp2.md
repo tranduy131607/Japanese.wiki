@@ -1,6 +1,10 @@
 https://stackoverflow.com/questions/31211506/how-stuff-and-for-xml-path-work-in-sql-server
 http://manhng.com/archive/sql-stuff/
 
+https://www.sqlservergeeks.com/t-sql-paging-stored-procedure/
+https://sqlperformance.com/2015/01/t-sql-queries/pagination-with-offset-fetch
+https://stackoverflow.com/questions/17803062/pagination-with-the-stored-procedure
+
 
 USE [Test1]
 GO
