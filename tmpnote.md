@@ -21,8 +21,13 @@ People_AccessLevel				Result(searchAll)
 	2	2			4	user4		988		
 	3	1								
 	3	3								
-				Result: paramGroupIDList='1,2'						
+				Result: với paramGroupIDList='1,2'						
 					PeopleId	FirstName	LastName	CardNumber	GroupName	AccessLevelName
 					1	user1		1213	HiVi, Group2	Quyền 1, Quyền 2, Quyền 3
 					3	user3		1213	HiVi	Quyền 1, Quyền 3
 										
+PeopleId	FirstName	LastName	CardNumber
+1	user1		11
+2	user2		12
+3	user3		13
+4	user4		14
