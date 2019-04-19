@@ -9,3 +9,5 @@
 	https://www.codeproject.com/Tips/677599/ASP-NET-MVC-Ajax-Infinite-Scroll
 	http://harshw.com/infinite-scroll-using-jquery-asp-net-mvc-mustache-entity-framework-paginate/
 	https://www.youtube.com/watch?v=t1zup6_KlKc
+
+https://www.c-sharpcorner.com/UploadFile/ee01e6/different-way-to-convert-datatable-to-list/
