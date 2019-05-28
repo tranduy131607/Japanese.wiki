@@ -15,6 +15,7 @@ Welcome to the Japanese wiki!
 </CameraControl>
 
 condition to check insert or update
+https://thoughtbot.com/blog/ordering-within-a-sql-group-by-clause
 (1)
 	Select Top 1 
 	from AuditTrail
