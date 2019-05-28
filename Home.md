@@ -33,7 +33,7 @@ condition to check insert or update
 				and ServerId = paramServerId
 				and ClientId = paramClientIp
 			);
-
+  --Test select max id with username
 (2) If not exist (1) => Insert New
 	Else 	
 		(2.1) 	Compare UpdateTime from record at (1) with paramExecuteTime
