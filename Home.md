@@ -1,4 +1,14 @@
 Welcome to the Japanese wiki!
+
+'MODIFY XML
+https://stackoverflow.com/questions/30740433/t-sql-update-xml-element-value-based-on-another-element-value
+https://stackoverflow.com/questions/12545964/updating-xml-attributes-with-new-values-in-a-sql-server-2008-table
+https://stackoverflow.com/questions/1440666/update-xml-node-value-in-sql-server
+https://stackoverflow.com/questions/18132697/sql-server-update-value-xml-node
+https://www.mssqltips.com/sqlservertip/2738/examples-of-using-xquery-to-update-xml-data-in-sql-server/
+https://docs.microsoft.com/en-us/sql/t-sql/xml/replace-value-of-xml-dml?view=sql-server-2017
+https://www.codeproject.com/Questions/1167336/How-to-update-XML-node-value-with-new-value
+
 <cc>
 	<ExecutedTime></ExecutedTime>
 	<C>
