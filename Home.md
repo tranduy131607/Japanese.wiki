@@ -1,18 +1,16 @@
 Welcome to the Japanese wiki!
-<CameraControl>	
-	<Camera>
+<cc>
+	<ExecutedTime></ExecutedTime>
+	<C>
 		<ID></ID>
 		<Name></Name>
 		<IP></IP>
-	</Camera>
-	<Server>
-		<ID></ID>
-		<Name></ID>
-	</Server>
+	</C>
+	<ServerID></ServerID>
 	<ClientIP></ClientIP>
-	<Detail>ActionName - ExecutedTime</Detail>
+	<Action>ActionName - ExecutedTime</Action>
 	<UpdateTime></UpdateTime>
-</CameraControl>
+</cc>
 
 condition to check insert or update
 https://thoughtbot.com/blog/ordering-within-a-sql-group-by-clause
