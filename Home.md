@@ -21,6 +21,7 @@ https://www.codeproject.com/Questions/1167336/How-to-update-XML-node-value-with-
 	<ClientIP></ClientIP>
 	<Action>ActionName - ExecutedTime</Action>
 	<UpdateTime></UpdateTime>
+        <ControlType></ControlType>
 </cc>
 
 condition to check insert or update
