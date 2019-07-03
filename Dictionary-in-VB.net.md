@@ -83,3 +83,25 @@ Module Program
         End Property
     End Class
 End Module
+
+
+
+Private Function GetUserNameWithoutDomainName(userName As String) As String
+        Dim str As String = ""
+        Try
+            If Not String.IsNullOrEmpty(userName) Then
+                If userName.Contains("\") Then
+                    Dim arrStr As String() = userName.Split("\"c)
+                    Return arrStr(arrStr.Length - 1)
+                ElseIf userName.Contains("/") Then
+                    Dim arrStr As String() = userName.Split("/"c)
+                    Return arrStr(arrStr.Length - 1)
+                Else
+                    Return userName
+                End If
+            End If
+        Catch ex As Exception
+            Return userName
+        End Try
+        Return str
+    End Function
