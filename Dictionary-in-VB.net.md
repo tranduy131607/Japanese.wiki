@@ -105,3 +105,169 @@ Private Function GetUserNameWithoutDomainName(userName As String) As String
         End Try
         Return str
     End Function
+
+
+
+VideoServerDiagnostics.exe
+
+----Start MonitorPlus 7.5 with download complete
+Command Code: GetFileListsWithinTimeRange
+Command Code: GetFileListsWithExtraFileInfoWithAudio
+Command Code: MediaFileAVStreamingHeaderInfo
+Command Code: GetKeyFrameIndex
+Command Code: MediaFileAVStreaming
+Command Code: MediaFileAVStreaming
+Command Code: MediaFileAVStreaming
+Command Code: MediaFileAVStreaming
+Command Code: MediaFileAVStreaming
+Command Code: MediaFileAVStreaming
+Command Code: CreateAClipLog
+Command Code: LogAuditEvent
+----MonitorPlus 7.5 with download complete
+
+
+----Start MonitorPlus 7.5 with download is cancel by user
+Command Code: GetThumbnailAtATime
+Command Code: GetThumbnailAtATime
+Command Code: GetFileListsWithinTimeRange
+Command Code: GetFileListsWithExtraFileInfoWithAudio
+Command Code: MediaFileAVStreamingHeaderInfo
+Command Code: GetKeyFrameIndex
+Command Code: MediaFileAVStreaming
+Command Code: MediaFileAVStreaming
+Command Code: MediaFileAVStreaming
+Command Code: MediaFileAVStreaming
+Command Code: MediaFileAVStreaming
+Command Code: MediaFileAVStreaming
+Command Code: MediaFileAVStreaming
+----End MonitorPlus 7.5 with download is cancel by user
+
+----Start MonitorStation Case1
+
+Command Code: MediaFileDownload
+Command Code: MediaFileDownload
+Command Code: MediaFileDownload
+Command Code: MediaFileDownload
+Command Code: MediaFileDownload
+
+----Start MonitorStation Case2
+Command Code: MediaFileAVStreaming
+Command Code: MediaFileAVStreaming
+Command Code: MediaFileAVStreaming
+Command Code: MediaFileAVStreaming
+Command Code: MediaFileAVStreaming
+Command Code: MediaFileAVStreaming
+
+
+----Start WebClient
+
+Command Code: GetFileListsWithinTimeRange
+Command Code: GetFileListsWithExtraFileInfo
+Command Code: MediaFileAVStreamingHeaderInfo
+Command Code: MediaFileAVStreaming
+Command Code: MediaFileAVStreaming
+Command Code: MediaFileAVStreaming
+Command Code: MediaFileAVStreaming
+
+
+'audit log for playback
+WriteAuditLogForPlaybackOnMacIphone(CameraID, FilenameFullpath, isst)
+
+
+'----------------------------------------
+'In Server
+'VITypes.CommandCodes.GetFileListsWithinTimeRange
+	CommonCMDHeader
+		IntParameter1: CameraID
+		IntParameter2: Time interval: 1s
+		IntParameter3:
+		StrParameter1: StartTime (User select)
+		StrParameter2: EndTime(User select)
+		StrParameter3: 
+'VITypes.CommandCodes.GetFileListsWithExtraFileInfoWithAudio
+	CommonCMDHeader
+		IntParameter1: CameraID
+		IntParameter2:
+		IntParameter3:
+		StrParameter1: List File
+		StrParameter2: EndTime(User select) 636978456130000000
+		StrParameter3:
+'VITypes.CommandCodes.GetKeyFrameIndex
+	CommonCMDHeader
+		IntParameter1: StartFrameIndex: from startTime (User select)
+		IntParameter2: CameraID
+		IntParameter3:
+		StrParameter1: SingleFile
+		StrParameter2: 
+		StrParameter3:
+'VITypes.CommandCodes.MediaFileAVStreamingHeaderInfo
+	CommonCMDHeader
+		IntParameter1: CameraID
+		IntParameter2:
+		IntParameter3:
+		StrParameter1: Single File(Each file in List)
+		StrParameter2: 
+		StrParameter3:
+'VITypes.CommandCodes.MediaFileAVStreaming
+	CommonCMDHeader
+		IntParameter1: StartFrameIndex of File that contains in range StartTime and EndTime (User select) and increase
+		IntParameter2: EndFrameIndex: Total Frame of File - 1
+		IntParameter3: -1
+		StrParameter1: Single File(Each file in List)
+		StrParameter2: 
+		StrParameter3: CameraID & Total Frame   "1388632409;9571;0"
+	
+'VITypes.CommandCodes.CreateAClipLog
+		CommonCMDHeader
+		IntParameter1: 
+		IntParameter2: 
+		IntParameter3: 
+		StrParameter1: StartTime(User select)
+		StrParameter2: EndTime(User Select)
+		StrParameter3: CameraID
+		
+		
+'*****---------------------------------------------------
+SessionID: 7825458669250886656
+'In MonitorPlus   12:58:42 => 14:00:00
+'VITypes.CommandCodes.GetFileListsWithinTimeRange
+	CommonCMDHeader
+		IntParameter1: CameraID
+		IntParameter2: Time interval: 1s
+		IntParameter3:
+		StrParameter1: StartTime (User select)
+		StrParameter2: EndTime (User select)
+		StrParameter3: 
+'VITypes.CommandCodes.GetFileListsWithExtraFileInfoWithAudio
+	CommonCMDHeader
+		IntParameter1: CameraID
+		IntParameter2:
+		IntParameter3:
+		StrParameter1: List File
+		StrParameter2: EndTime(User select)
+		StrParameter3:
+'VITypes.CommandCodes.GetKeyFrameIndex
+	CommonCMDHeader
+		IntParameter1: StartFrameIndex: from startTime (User select)
+		IntParameter2: CameraID
+		IntParameter3:
+		StrParameter1: SingleFile
+		StrParameter2: 
+		StrParameter3:
+'VITypes.CommandCodes.MediaFileAVStreamingHeaderInfo
+	CommonCMDHeader
+		IntParameter1: CameraID
+		IntParameter2:
+		IntParameter3:
+		StrParameter1: Single File(Each file in List)
+		StrParameter2: 
+		StrParameter3:
+'VITypes.CommandCodes.MediaFileAVStreaming
+	CommonCMDHeader
+		IntParameter1: StartFrameIndex of File that contains in range StartTime and EndTime (User select) and increase
+		IntParameter2: EndFrame: Total Frame of File -1
+		IntParameter3: -1
+		StrParameter1: Single File(Each file in List)
+		StrParameter2:
+		StrParameter3: CameraID & Total Frame   "1388632409;9571;0"
+	
