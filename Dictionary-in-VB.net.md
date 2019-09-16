@@ -1,3 +1,18 @@
+ if (info.LastWriteTime <= DateTime.Now.AddDays(-1))
+            {
+                info.Delete();
+                iCnt += 1;
+            }
+
+if(DateTime.Now >= startTime.AddDay(1)) then
+     '1. delete log
+     '2. update startTime
+     startTime = DateTime.Now
+end if
+
+
+
+
 Imports System
 Imports System.Text
 
