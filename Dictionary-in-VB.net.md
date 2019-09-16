@@ -10,7 +10,10 @@ if(DateTime.Now >= startTime.AddDay(1)) then
      startTime = DateTime.Now
 end if
 
-
+ if(creationTime < (DateTime.Now- new TimeSpan(90, 0, 0, 0)))
+        {
+            fi.Delete();
+        }
 
 
 Imports System
