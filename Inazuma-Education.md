@@ -1,6 +1,7 @@
 どうした=ものか［=もんか］（読み）どうしたものか
 chuyen co tich nhat ban
 https://www.youtube.com/playlist?list=PLi17NKCxu5tbBMfnlY7_9hkHA05nZZ5a1
+https://www.youtube.com/watch?v=TSlHgvxZqSo
 
 クラスのルール
 1.日本語のみ使用すること
