@@ -1138,6 +1138,9 @@ ITの仕事をしています。
 	
 '------------------------2019/11/13------------------------	
 '------------------------日本でやりたいこと-------------------------
+https://laodongnhatban.com.vn/10-mon-banh-mochi-nhat-ban-nen-thu-mot-lan-trong-doi-1023.htm
+http://trungtamduhocnhat.com/cam-nang-du-hoc/nhung-dieu-cam-ky-khi-song-tai-nhat.html
+
 富士山											ふじさん
 東京タワー	
 着物												きもの
@@ -1154,19 +1157,19 @@ ITの仕事をしています。
 		一度富士山を見に行きたいです。　友達が大阪に住んでいるので、友達に会うため大阪にも行きたいです。
 	
 	３．　日本で働きたいですか？
-		日本で就職したいです。　
+		日本で就職したいです。日本にいるために、日本語を勉強するチャンスがたくさんあります。
+		ちなみに日本は景色もとてもきれいです、日本の名所に旅行に行きたいです。
 		
 	４．　日本のどんなお土産を買って帰りたいですか。
 		お土産に日本のチョコレートと餅を買って帰りたいです。
 		時々同僚は日本へ出張して、お土産にそのを買って帰ります。　ｔ
 		お持ちの種類がたくさんありますね。　とても美味しいと思います。
-		https://laodongnhatban.com.vn/10-mon-banh-mochi-nhat-ban-nen-thu-mot-lan-trong-doi-1023.htm
+		
 		Daifuku餅と抹茶餅を食べたことがあります。
 	
 	５．　日本で気をつけるべきことは何ですか。
 		電車の中では迷惑をかけない方がいいと言われています。
-		http://trungtamduhocnhat.com/cam-nang-du-hoc/nhung-dieu-cam-ky-khi-song-tai-nhat.html
-		Không đi bộ về phía bên phải
+		歩くとき、右側に行かないって。
 
 
 
