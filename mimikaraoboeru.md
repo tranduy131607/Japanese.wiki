@@ -1,3 +1,6 @@
+https://www.mlcjapanese.co.jp/n3_jlpt_kanji_quiz_04.html
+
+
 STT		語彙				
 1		男性				
 2		女性				
