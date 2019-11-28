@@ -40,3 +40,46 @@ Public Class Thumbnail
     Public thumbnailWidth As String
     Public thumbnailHight As String
 End Class
+
+
+Module Program
+    Private Sub ConvertOjectToJson()
+        Dim alarmResult As New AlarmResultResponseMain()
+        alarmResult.status_body = New StatusBody()
+        alarmResult.status_body.sessionId = Guid.NewGuid().ToString()
+        alarmResult.status_body.status = "true"
+
+        Dim resultBody As AlarmResultBody = New AlarmResultBody()
+        resultBody.cameraId = Guid.NewGuid().ToString()
+        resultBody.systemId = Guid.NewGuid().ToString()
+        Dim thumbList As New List(Of Thumbnail)
+
+        Dim thumb1 As New Thumbnail
+        thumb1.thumnailId = Guid.NewGuid().ToString()
+        thumb1.thumnailBase64 = "dafasfafasdfasdfasdfasdfasf"
+        thumb1.thumbnailWidth = "25"
+        thumb1.thumbnailHight = "25"
+
+        Dim thumb2 As New Thumbnail
+        thumb2.thumnailId = Guid.NewGuid().ToString()
+        thumb2.thumnailBase64 = "dafasfafasdfasdfasdfasdfasf"
+        thumb2.thumbnailWidth = "25"
+        thumb2.thumbnailHight = "25"
+
+        thumbList.Add(thumb1)
+        thumbList.Add(thumb2)
+        resultBody.detail = thumbList.ToArray()
+        alarmResult.result_body = resultBody
+
+        Dim str As String = JsonConvert.SerializeObject(alarmResult)
+        Dim obj As AlarmResultResponseMain = JsonConvert.DeserializeObject(Of AlarmResultResponseMain)(str)
+        Dim b As Integer = 0
+        Dim tmpResultBody As AlarmResultBody = CType(obj.result_body, AlarmResultBody)
+
+        Dim c As Integer = 0
+    End Sub
+    Sub Main(args As String())
+        Console.WriteLine("Hello World!")
+        ConvertOjectToJson()
+    End Sub
+End Module
