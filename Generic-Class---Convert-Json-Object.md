@@ -1,7 +1,8 @@
 https://www.c-sharpcorner.com/article/object-to-json-converter/
 https://www.tutorialsteacher.com/csharp/csharp-generics
 https://www.newtonsoft.com/json/help/html/SerializingJSON.htm
-
+using dictionary to add any custom property to json
+https://stackoverflow.com/questions/35175202/newtonsoft-json-serialisation-of-a-dictionary-with-custom-properties
 Public Class StatusBody
     Public sessionId As String
     Public status As String
