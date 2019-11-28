@@ -15,7 +15,12 @@ Public Class ResponseObject(Of T)
     'Sub New(value As T)
     '    result_body = value
     'End Sub
+
+    Public Overrides Function ToString() As String
+        Return JsonConvert.SerializeObject(Me)
+    End Function
 End Class
+
 
 
 Public Class AlarmResultResponseMain
@@ -24,6 +29,10 @@ Public Class AlarmResultResponseMain
     'Sub New(value As AlarmResultBody)
     '    result_body = value
     'End Sub
+
+   'Public Function ToJson() As String
+    '    Return JsonConvert.SerializeObject(Me)
+    'End Function
 
 End Class
 
