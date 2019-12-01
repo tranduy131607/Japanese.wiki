@@ -93,3 +93,43 @@ Module Program
         ConvertOjectToJson()
     End Sub
 End Module
+
+
+
+Public Class ResponseObject(Of T)
+    Private jsonSetting As JsonSerializerSettings = New JsonSerializerSettings() With {
+                                                        .NullValueHandling = NullValueHandling.Ignore,
+                                                        .MissingMemberHandling = MissingMemberHandling.Error
+                                                    }
+    <JsonProperty(PropertyName:="result_body")>
+    Public Property ResultBody As T
+    <JsonProperty(PropertyName:="status_body")>
+    Public Property StatusBody As StatusBody
+
+    'Sub New(value As T)
+    '    result_body = value
+    'End Sub
+
+    Public Overridable Function ToJson() As String
+        Return JsonConvert.SerializeObject(Me, jsonSetting)
+    End Function
+
+End Class
+
+Public Class JsonConvertUtils(Of T)
+    Public Function DeserializeObject(jsonStr As String) As T
+        Return JsonConvert.DeserializeObject(Of T)(jsonStr,
+                                                   New JsonSerializerSettings() With {
+                                                        .MissingMemberHandling = MissingMemberHandling.Error
+                                                    })
+    End Function
+
+    Public Function SerializeObject(obj As T) As String
+
+        Dim jsonSetting As JsonSerializerSettings = New JsonSerializerSettings() With {
+                                                        .NullValueHandling = NullValueHandling.Ignore,
+                                                        .MissingMemberHandling = MissingMemberHandling.Error
+                                                    }
+        Return JsonConvert.SerializeObject(obj, jsonSetting)
+    End Function
+End Class
