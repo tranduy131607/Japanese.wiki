@@ -1,4 +1,5 @@
 Welcome to the Japanese wiki!
+https://nhac.vn/nhung-bai-hat-hay-nhat-cua-richard-clayderman-caD5N?st=soee3AW
 
 'MODIFY XML
 https://stackoverflow.com/questions/30740433/t-sql-update-xml-element-value-based-on-another-element-value
