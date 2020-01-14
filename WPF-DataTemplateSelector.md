@@ -11,3 +11,47 @@ https://stackoverflow.com/questions/14103159/previewmouseleftbuttondown-interfer
 ----Handle double click
 https://stackoverflow.com/questions/46888078/how-can-i-handle-single-and-double-click-events-on-a-listbox-wpf-xaml
 https://social.technet.microsoft.com/wiki/contents/articles/46543.wpf-handling-both-click-and-doubleclick-events.aspx
+<ListBox x:Name="lbOne" 
+         PreviewMouseLeftButtonDown="ListBox_PreviewMouseLeftButtonDown"
+         PreviewMouseMove="ListBox_PreviewMouseMove"
+         PreviewMouseLeftButtonUp="ListBox_PreviewMouseLeftButtonUp"
+         ... />
+
+
+ListBox dragSource = null;
+Point? potentialDragStartPoint = null;
+
+private void ListBox_PreviewMouseLeftButtonDown(object sender, MouseButtonEventArgs e)
+{
+    if (potentialDragStartPoint == null)
+    {
+        ListBox parent = (ListBox)sender;
+        potentialDragStartPoint = e.GetPosition(parent);
+    }
+}
+
+private void ListBox_PreviewMouseLeftButtonUp(object sender, MouseButtonEventArgs e)
+{
+    potentialDragStartPoint = null;
+}
+
+private void ListBox_PreviewMouseMove(object sender, MouseEventArgs e)
+{
+    if (potentialDragStartPoint == null) { return; }
+
+    ListBox parent = (ListBox)sender;
+    var dragPoint = e.GetPosition(parent);
+
+    Vector potentialDragLength = dragPoint - potentialDragStartPoint.Value;
+    if (potentialDragLength.Length > 5)
+    {
+        dragSource = parent;
+        object data = GetDataFromListBox(dragSource, potentialDragStartPoint.Value);
+
+        if (data != null)
+        {
+            DragDrop.DoDragDrop(parent, data, DragDropEffects.Move);
+            potentialDragStartPoint = null;
+        }
+    }
+}
